@@ -32,8 +32,8 @@ Gosto de levar uma ideia do protótipo no Figma até a interface em produção, 
 <sub>Node.js · Express · NestJS · GraphQL</sub></p>
 
 <p><strong>Bancos de dados</strong><br>
-<img src="https://skillicons.dev/icons?i=mysql" width="40" alt="MySQL" title="MySQL" /> <img src="https://skillicons.dev/icons?i=supabase" width="40" alt="Supabase" title="Supabase" /><br>
-<sub>MySQL · Supabase</sub></p>
+<img src="https://skillicons.dev/icons?i=mysql" width="40" alt="MySQL" title="MySQL" /> <img src="https://skillicons.dev/icons?i=postgres" width="40" alt="PostgreSQL" title="PostgreSQL" /> <img src="https://skillicons.dev/icons?i=supabase" width="40" alt="Supabase" title="Supabase" /><br>
+<sub>MySQL · PostgreSQL · Supabase</sub></p>
 
 <p><strong>Testes</strong><br>
 <img src="https://skillicons.dev/icons?i=cypress" width="40" alt="Cypress" title="Cypress" /> <img src="https://skillicons.dev/icons?i=jest" width="40" alt="Jest" title="Jest" /> <img src="https://skillicons.dev/icons?i=vitest" width="40" alt="Vitest" title="Vitest" /><br>
