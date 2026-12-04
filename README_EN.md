@@ -23,35 +23,25 @@ I like taking an idea from a Figma prototype all the way to a production interfa
 
 ### Tools
 
-**Front-end**
+<p><strong>Front-end</strong><br>
+<img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=vue" width="40" alt="Vue" title="Vue" /> <img src="https://skillicons.dev/icons?i=nuxt" width="40" alt="Nuxt" title="Nuxt" /> <img src="https://skillicons.dev/icons?i=react" width="40" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs" width="40" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=angular" width="40" alt="Angular" title="Angular" /> <img src="https://skillicons.dev/icons?i=sass" width="40" alt="Sass" title="Sass" /> <img src="https://skillicons.dev/icons?i=figma" width="40" alt="Figma" title="Figma" /><br>
+<sub>TypeScript · Vue · Nuxt · React · Next.js · Angular · Sass · Figma</sub></p>
 
-<p><img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=vue" width="40" alt="Vue" title="Vue" /> <img src="https://skillicons.dev/icons?i=nuxt" width="40" alt="Nuxt" title="Nuxt" /> <img src="https://skillicons.dev/icons?i=react" width="40" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs" width="40" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=angular" width="40" alt="Angular" title="Angular" /> <img src="https://skillicons.dev/icons?i=sass" width="40" alt="Sass" title="Sass" /> <img src="https://skillicons.dev/icons?i=figma" width="40" alt="Figma" title="Figma" /></p>
+<p><strong>Back-end</strong><br>
+<img src="https://skillicons.dev/icons?i=nodejs" width="40" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=express" width="40" alt="Express" title="Express" /> <img src="https://skillicons.dev/icons?i=nestjs" width="40" alt="NestJS" title="NestJS" /> <img src="https://skillicons.dev/icons?i=graphql" width="40" alt="GraphQL" title="GraphQL" /><br>
+<sub>Node.js · Express · NestJS · GraphQL</sub></p>
 
-<sub>TypeScript · Vue · Nuxt · React · Next.js · Angular · Sass · Figma</sub>
+<p><strong>Databases</strong><br>
+<img src="https://skillicons.dev/icons?i=mysql" width="40" alt="MySQL" title="MySQL" /> <img src="https://skillicons.dev/icons?i=supabase" width="40" alt="Supabase" title="Supabase" /><br>
+<sub>MySQL · Supabase</sub></p>
 
-**Back-end**
+<p><strong>Testing</strong><br>
+<img src="https://skillicons.dev/icons?i=cypress" width="40" alt="Cypress" title="Cypress" /> <img src="https://skillicons.dev/icons?i=jest" width="40" alt="Jest" title="Jest" /> <img src="https://skillicons.dev/icons?i=vitest" width="40" alt="Vitest" title="Vitest" /><br>
+<sub>Cypress · Jest · Vitest</sub></p>
 
-<p><img src="https://skillicons.dev/icons?i=nodejs" width="40" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=express" width="40" alt="Express" title="Express" /> <img src="https://skillicons.dev/icons?i=nestjs" width="40" alt="NestJS" title="NestJS" /> <img src="https://skillicons.dev/icons?i=graphql" width="40" alt="GraphQL" title="GraphQL" /></p>
-
-<sub>Node.js · Express · NestJS · GraphQL</sub>
-
-**Databases**
-
-<p><img src="https://skillicons.dev/icons?i=mysql" width="40" alt="MySQL" title="MySQL" /> <img src="https://skillicons.dev/icons?i=supabase" width="40" alt="Supabase" title="Supabase" /></p>
-
-<sub>MySQL · Supabase</sub>
-
-**Testing**
-
-<p><img src="https://skillicons.dev/icons?i=cypress" width="40" alt="Cypress" title="Cypress" /> <img src="https://skillicons.dev/icons?i=jest" width="40" alt="Jest" title="Jest" /> <img src="https://skillicons.dev/icons?i=vitest" width="40" alt="Vitest" title="Vitest" /></p>
-
-<sub>Cypress · Jest · Vitest</sub>
-
-**Other**
-
-<p><img src="https://skillicons.dev/icons?i=git" width="40" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker" title="Docker" /></p>
-
-<sub>Git · Docker</sub>
+<p><strong>Other</strong><br>
+<img src="https://skillicons.dev/icons?i=git" width="40" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker" title="Docker" /><br>
+<sub>Git · Docker</sub></p>
 
 ---
 
