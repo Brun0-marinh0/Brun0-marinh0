@@ -17,6 +17,10 @@ Gosto de levar uma ideia do protótipo no Figma até a interface em produção, 
 - **Interação**: animação, feedback e os estados de carregamento, vazio e erro fazem parte do produto.
 - **Design e código juntos**: desenho a interface e implemento com componentes reutilizáveis.
 
+### Projeto atual
+
+**[BombOffice](https://github.com/Brun0-marinh0/bomb-office)**: batalha de bombas online para 2 a 8 jogadores, feita em Godot, para jogar com os colegas na hora do almoço. [Jogue no navegador](https://bombeoffice.cabecadocachorro.com.br/)
+
 ### Ferramentas
 
 **Front-end**

@@ -17,6 +17,10 @@ I like taking an idea from a Figma prototype all the way to a production interfa
 - **Interaction**: animation, feedback, and loading, empty and error states are part of the product.
 - **Design and code together**: I design the interface and build it with reusable components.
 
+### Current project
+
+**[BombOffice](https://github.com/Brun0-marinh0/bomb-office)**: an online bomb battle for 2 to 8 players, built with Godot, made for playing with coworkers over lunch. [Play in the browser](https://bombeoffice.cabecadocachorro.com.br/)
+
 ### Tools
 
 **Front-end**
