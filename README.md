@@ -35,9 +35,23 @@ Gosto de levar uma ideia do protótipo no Figma até a interface em produção, 
 
 <sub>Node.js · Express · NestJS · GraphQL</sub>
 
-**Bancos de dados**: MySQL, Supabase<br>
-**Testes**: Cypress, Jest, Vitest<br>
-**Outros**: Git, Docker
+**Bancos de dados**
+
+<p><img src="https://skillicons.dev/icons?i=mysql" width="40" alt="MySQL" title="MySQL" /> <img src="https://skillicons.dev/icons?i=supabase" width="40" alt="Supabase" title="Supabase" /></p>
+
+<sub>MySQL · Supabase</sub>
+
+**Testes**
+
+<p><img src="https://skillicons.dev/icons?i=cypress" width="40" alt="Cypress" title="Cypress" /> <img src="https://skillicons.dev/icons?i=jest" width="40" alt="Jest" title="Jest" /> <img src="https://skillicons.dev/icons?i=vitest" width="40" alt="Vitest" title="Vitest" /></p>
+
+<sub>Cypress · Jest · Vitest</sub>
+
+**Outros**
+
+<p><img src="https://skillicons.dev/icons?i=git" width="40" alt="Git" title="Git" /> <img src="https://skillicons.dev/icons?i=docker" width="40" alt="Docker" title="Docker" /></p>
+
+<sub>Git · Docker</sub>
 
 ---
 
