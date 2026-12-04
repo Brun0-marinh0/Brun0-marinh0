@@ -25,23 +25,13 @@ I like taking an idea from a Figma prototype all the way to a production interfa
 
 **Front-end**
 
-<img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" title="TypeScript" />
-<img src="https://skillicons.dev/icons?i=vue" width="40" alt="Vue" title="Vue" />
-<img src="https://skillicons.dev/icons?i=nuxt" width="40" alt="Nuxt" title="Nuxt" />
-<img src="https://skillicons.dev/icons?i=react" width="40" alt="React" title="React" />
-<img src="https://skillicons.dev/icons?i=nextjs" width="40" alt="Next.js" title="Next.js" />
-<img src="https://skillicons.dev/icons?i=angular" width="40" alt="Angular" title="Angular" />
-<img src="https://skillicons.dev/icons?i=sass" width="40" alt="Sass" title="Sass" />
-<img src="https://skillicons.dev/icons?i=figma" width="40" alt="Figma" title="Figma" />
+<p><img src="https://skillicons.dev/icons?i=ts" width="40" alt="TypeScript" title="TypeScript" /> <img src="https://skillicons.dev/icons?i=vue" width="40" alt="Vue" title="Vue" /> <img src="https://skillicons.dev/icons?i=nuxt" width="40" alt="Nuxt" title="Nuxt" /> <img src="https://skillicons.dev/icons?i=react" width="40" alt="React" title="React" /> <img src="https://skillicons.dev/icons?i=nextjs" width="40" alt="Next.js" title="Next.js" /> <img src="https://skillicons.dev/icons?i=angular" width="40" alt="Angular" title="Angular" /> <img src="https://skillicons.dev/icons?i=sass" width="40" alt="Sass" title="Sass" /> <img src="https://skillicons.dev/icons?i=figma" width="40" alt="Figma" title="Figma" /></p>
 
 <sub>TypeScript · Vue · Nuxt · React · Next.js · Angular · Sass · Figma</sub>
 
 **Back-end**
 
-<img src="https://skillicons.dev/icons?i=nodejs" width="40" alt="Node.js" title="Node.js" />
-<img src="https://skillicons.dev/icons?i=express" width="40" alt="Express" title="Express" />
-<img src="https://skillicons.dev/icons?i=nestjs" width="40" alt="NestJS" title="NestJS" />
-<img src="https://skillicons.dev/icons?i=graphql" width="40" alt="GraphQL" title="GraphQL" />
+<p><img src="https://skillicons.dev/icons?i=nodejs" width="40" alt="Node.js" title="Node.js" /> <img src="https://skillicons.dev/icons?i=express" width="40" alt="Express" title="Express" /> <img src="https://skillicons.dev/icons?i=nestjs" width="40" alt="NestJS" title="NestJS" /> <img src="https://skillicons.dev/icons?i=graphql" width="40" alt="GraphQL" title="GraphQL" /></p>
 
 <sub>Node.js · Express · NestJS · GraphQL</sub>
 
