@@ -1,3 +1,5 @@
+<img src="./banner.svg" width="100%" alt="Computador antigo com um rosto sorridente que vira hello world, com setas de mouse subindo ao fundo" />
+
 ## Bruno Marinho
 
 Desenvolvedor front-end com foco em experiência do usuário, que também trabalha com back-end.
